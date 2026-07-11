@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mapa Villa Albertina</title>
+
+<style>
+
+body{
+    background:#f5f5f5;
+    font-family:Arial;
+    margin:30px;
+}
+
+.mapa{
+    display:grid;
+    grid-template-columns:repeat(3,auto);
+
+    column-gap:35px;   /* separación entre territorios */
+    row-gap:35px;
+
+    justify-content:center;
+}
+
+.casas{
+    display:grid;
+    grid-template-columns:repeat(2,42px);
+    grid-template-rows:repeat(2,42px);
+
+    column-gap:8px;   /* calle vertical */
+    row-gap:8px;      /* calle horizontal */
+}
+
+.casa{
+    width:42px;
+    height:42px;
+    border:2px solid black;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-weight:bold;
+    font-size:20px;
+}
+/* Colores */
+.bordo{background:#c22c2c;}
+.rojo{background:#ff2a2a;}
+.marron{background:#a45c16;}
+.violeta{background:#b55cff;}
+.beige{background:#fff0b0;}
+.verde{background:#3cff48;}
+.azul{background:#64b5ff;}
+.celeste{background:#86f0ff;}
+.gris{background:#cfcfcf;}
+.rosa{background:#ffb3dc;}
+.naranja{background: #ffb347;}
+.amarillo{background: #ffff00;}
+.celesteoscuro{background: #246276;}
+.azulopaco{background: #4682b4;}
+.grisoscuro{background: #a9a9a9;}
+.fucsia{background: #ff00ff;}
+
+</style>
+</head>
+
+<body>
+
+<div id="mapa" class="mapa"></div>
+
+<script>
+
+// Colores en el orden que quieras repetir
+const sectores = [
+
+    {numero:2,color:"marron"},
+    {numero:3,color:"violeta"},
+    {numero:4,color:"beige"},
+
+    {numero:7,color:"verde"},
+    {numero:6,color:"naranja"},
+    {numero:5,color:"gris"},
+    
+    
+    {numero:8,color:"azul"},
+    {numero:9,color:"rosa"},
+    {numero:10,color:"grisoscuro"},
+
+    {numero:13,color:"gris"},
+    {numero:12,color:"amarillo"},
+    {numero:11,color:"azulopaco"},
+    
+    {numero:14,color:"bordo"},
+    {numero:15,color:"celesteoscuro"},
+    {numero:16,color:"verde"},
+
+    {numero:19,color:"rosa"},
+    {numero:18,color:"violeta"},
+    {numero:17,color:"celeste"},
+
+    {numero:20,color:"azul"},
+    {numero:21,color:"grisoscuro"},
+    {numero:22,color:"fucsia"},
+
+];
+
+const mapa = document.getElementById("mapa");
+
+for(let i = sectores.length - 1; i >= 0; i--){
+
+    const s = sectores[i];
+
+    mapa.innerHTML += `
+        <div class="casas">
+
+            <div class="casa ${s.color}">${s.numero}</div>
+            <div class="casa ${s.color}">c</div>
+
+            <div class="casa ${s.color}">a</div>
+            <div class="casa ${s.color}">b</div>
+
+        </div>
+    `;
+}
+
+</script>
+
+</body>
+</html>
