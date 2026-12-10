@@ -55,6 +55,64 @@
         stroke: none;
       }
 
+      .referencia-hito.ref-escuela {
+  fill: #dcfce7;
+  stroke: #16a34a;
+  stroke-width: 1.2px;
+}
+
+.referencia-hito.ref-escuela:hover {
+  fill: #bbf7d0;
+}
+
+/* Texto corto dentro de cada escuela */
+.etiqueta-escuela {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 7.5px;
+  font-weight: 700;
+  fill: #14532d;
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Salita (Salud - rojo/rosa suave) */
+.referencia-hito.ref-salud {
+  fill: #fee2e2;
+  stroke: #dc2626;
+  stroke-width: 1.2px;
+}
+
+.etiqueta-salud {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 5px;
+  font-weight: 700;
+  fill: #7f1d1d;
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Planta de agua (Agua - celeste suave) */
+.referencia-hito.ref-agua {
+  fill: #e0f2fe;
+  stroke: #0284c7;
+  stroke-width: 1.2px;
+}
+
+.etiqueta-agua {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 6.5px;
+  font-weight: 700;
+  fill: #0c4a6e;
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+  user-select: none;
+}
+
       /* El contorno clonado detrás del grupo dibuja el borde exterior continuo */
       .contorno-exterior {
         fill: none;
@@ -1900,92 +1958,98 @@
                   points="196,70 201,68 220,78 214,86 194,72"
                 />
               </g>
-              <polygon
-                id="Arroyo del rey (Punta alta a Bayona)"
-                class="referencia-hito"
-                points="1236,949 1243,948 1244,558 1230,557 1234,948"
-              />
-              <polygon
-                id="Arroyo de rey (Bayona a Tartagal)"
-                class="referencia-hito"
-                points="1242,541 1237,529 1217,298 1220,157 1225,158 1235,142 1223,132 1209,165 1204,294 1228,542 1242,545"
-              />
-              <polygon
-                id="Camping y piletas Villa Albertina"
-                class="referencia-hito"
-                points="1204,299 1162,300 1161,305 1110,304 1111,312 1099,314 1098,391 1109,391 1108,401 1098,399 1097,542 1231,542 1220,449 1212,376 1201,297"
-              />
-              <polygon
-                id="Anses"
-                class="referencia-hito"
-                points="1196,553 1197,566 1230,566 1228,552 1198,553"
-              />
-              <polygon
-                id="Parque Villa Albertina"
-                class="referencia-hito"
-                points="1193,555 1099,557 1097,582 1108,583 1108,596 1099,596 1098,891 1217,889 1216,950 1236,951 1231,555 1193,554"
-              />
-              <polygon
-                id="Planta de agua"
-                class="referencia-hito"
-                points="741,547 764,546 765,604 738,603 739,547"
-              />
-              <polygon
-                id="Plaza 1 (enfrente 34d)"
-                class="referencia-hito"
-                points="739,511 761,510 763,540 740,540 736,512"
-              />
-              <polygon
-                id="Plaza 2 (enfrente 32c)"
-                class="referencia-hito"
-                points="735,440 761,439 763,397 737,398 735,441"
-              />
-              <polygon
-                id="Campo monjas"
-                class="referencia-hito"
-                points="561,607 561,553 600,553 599,393 430,395 431,609 561,608"
-              />
-              <polygon
-                id="Escuela 92"
-                class="referencia-hito"
-                points="561,334 598,332 598,386 564,385 565,334"
-              />
-              <polygon
-                id="Escuela tecnica 9"
-                class="referencia-hito"
-                points="559,318 596,318 598,250 565,252 562,316"
-              />
-              <polygon
-                id="Escuela secundaria 35"
-                class="referencia-hito"
-                points="95,114 125,127 143,106 101,93 96,114"
-              />
-              <polygon
-                id="Salita 37c"
-                class="referencia-hito"
-                points="694,428 683,427 683,410 692,411"
-              />
-              <polygon
-                id="Campo y Basural terri 26"
-                class="manzana"
-                points="1121,262 1193,262 1194,275 1184,284 1150,285 1146,276 1117,276 1122,263"
-              />
-              <polygon
-                id="Arroyo en 45a"
-                class="manzana"
-                points="301,117 327,266 327,301 331,334 339,332 328,242 316,156 307,118 302,118"
-              />
-              <polygon
-                id="arroyo en 45b"
-                class="manzana"
-                points="336,496 336,436 330,427 335,357 331,355 327,426 332,438 333,500 336,500"
-              />
-              <polygon
-                id="arroyo terri 57"
-                class="manzana"
-                points="236,77 245,86 57,381 52,367 236,78"
-              />
-            </g>
+<polygon
+  id="Arroyo del rey (Punta alta a Bayona)"
+  class="referencia-hito"
+  points="1234,949 1243,949 1244,558 1230,558 1234,949"
+/>
+<polygon
+  id="Arroyo de rey (Bayona a Tartagal)"
+  class="referencia-hito"
+  points="1242,542 1237,529 1217,298 1220,157 1225,158 1235,142 1223,132 1209,165 1204,294 1228,542 1242,542"
+/>
+<polygon
+  id="Camping y piletas Villa Albertina"
+  class="referencia-hito"
+  points="1202,298 1162,300 1161,304 1110,304 1110,312 1098,313 1098,391 1109,391 1108,400 1098,399 1097,542 1231,542 1220,449 1212,376 1202,298"
+/>
+<polygon
+  id="Anses"
+  class="referencia-hito"
+  points="1196,552 1230,552 1230,566 1196,566 1196,552"
+/>
+<polygon
+  id="Parque Villa Albertina"
+  class="referencia-hito"
+  points="1193,555 1099,557 1098,582 1108,583 1108,596 1099,596 1098,891 1217,890 1216,950 1236,950 1231,555 1193,555"
+/>
+<polygon
+  id="Planta de agua"
+  class="referencia-hito ref-agua"
+  points="738,546 765,546 765,604 738,604 738,546"
+/>
+<polygon
+  id="Plaza 1 (enfrente 34d)"
+  class="referencia-hito"
+  points="736,510 763,510 763,540 736,540 736,510"
+/>
+<polygon
+  id="Plaza 2 (enfrente 32c)"
+  class="referencia-hito"
+  points="735,397 763,397 763,441 735,441 735,397"
+/>
+<polygon
+  id="Campo monjas"
+  class="referencia-hito"
+  points="430,395 599,394 600,553 561,553 561,608 431,608 430,395"
+/>
+<polygon
+  id="Escuela 92"
+  class="referencia-hito ref-escuela"
+  points="561,332 598,332 598,386 561,386 561,332"
+/>
+<polygon
+  id="Escuela tecnica 9"
+  class="referencia-hito ref-escuela"
+  points="559,250 598,250 598,318 559,318 559,250"
+/>
+<polygon
+  id="Escuela secundaria 35"
+  class="referencia-hito ref-escuela"
+  points="95,114 125,127 143,106 101,93 95,114"
+/>
+<polygon
+  id="Planta de agua"
+  class="referencia-hito ref-agua"
+  points="738,546 765,546 765,604 738,604 738,546"
+/>
+<polygon
+  id="Campo y Basural terri 26"
+  class="manzana"
+  points="1118,262 1193,262 1194,275 1184,285 1150,285 1146,276 1118,276 1118,262"
+/>
+<polygon
+  id="Arroyo en 45a"
+  class="manzana"
+  points="301,117 307,117 316,156 328,242 339,333 331,334 327,301 327,266 301,117"
+/>
+<polygon
+  id="arroyo en 45b"
+  class="manzana"
+  points="331,355 335,357 330,427 336,436 336,500 333,500 332,438 327,426 331,355"
+/>
+<polygon
+  id="arroyo terri 57"
+  class="manzana"
+  points="236,77 245,86 57,381 52,367 236,77"
+/>
+<g id="etiquetas-hitos">
+  <text x="579.5" y="359" class="etiqueta-escuela">ESC 92</text>
+  <text x="578.5" y="284" class="etiqueta-escuela">ET 9</text>
+  <text x="115.5" y="111.5" class="etiqueta-escuela" transform="rotate(14 115.5 111.5)">ES 35</text>
+  <text x="751.5" y="575" class="etiqueta-agua" transform="rotate(-90 751.5 575)">AGUA</text>
+  <text x="688.5" y="419" class="etiqueta-salud" transform="rotate(-90 688.5 419)">SALITA</text>
+</g>
 
             <!-- Capa de etiquetas calculadas por centroide -->
             <g id="labels-layer" class="svg-label-group"></g>
@@ -2627,7 +2691,9 @@
               );
               textEl.dataset.baseSize = baseSize.toFixed(2);
               textEl.style.fontSize = `${baseSize}px`;
-              textEl.textContent = block.letra.toUpperCase();
+              textEl.textContent = block.letra.toLowerCase() === "a"
+                ? String(tMeta.num)
+                : block.letra.toLowerCase();
 
               labelsLayer.appendChild(textEl);
             });
@@ -2761,11 +2827,16 @@
               );
             lbl.style.opacity = isDimmed ? "0.2" : "1";
 
+            const letraMinuscula = letra.toLowerCase();
             if (showFullCode) {
-              lbl.textContent = `${tNum}-${letra.toUpperCase()}`;
+              lbl.textContent = letraMinuscula === "a"
+                ? String(tNum)
+                : `${tNum}-${letraMinuscula}`;
               lbl.style.fontSize = `${Math.max(5.5, baseSize * 0.78)}px`;
             } else {
-              lbl.textContent = letra.toUpperCase();
+              lbl.textContent = letraMinuscula === "a"
+                ? String(tNum)
+                : letraMinuscula;
               lbl.style.fontSize = `${baseSize}px`;
             }
           });
@@ -2921,7 +2992,7 @@
                   </span>
                 </div>
                 <p class="text-xs text-slate-500 mt-0.5 truncate">
-                  ${tData.assignee ? `Asignado a: <strong class="font-medium text-slate-700">${escapeHtml(tData.assignee)}</strong>` : `${totalBlocks} manzanas (${tMeta.blocks.map((b) => b.letra.toUpperCase()).join(", ")})`}
+                  ${tData.assignee ? `Asignado a: <strong class="font-medium text-slate-700">${escapeHtml(tData.assignee)}</strong>` : `${totalBlocks} manzanas (${tMeta.blocks.map((b) => b.letra.toLowerCase() === "a" ? tNum : b.letra.toLowerCase()).join(", ")})`}
                 </p>
               </div>
               <div class="flex items-center gap-2 shrink-0">
@@ -2979,10 +3050,10 @@
                 class="flex items-center gap-2.5 text-left flex-1 min-w-0"
               >
                 <span class="w-7 h-7 rounded-lg font-mono text-xs font-bold flex items-center justify-center ${checked ? "bg-emerald-100 text-emerald-800 border border-emerald-300" : "bg-slate-100 text-slate-700 border border-slate-200"}">
-                  ${block.letra.toUpperCase()}
+                  ${block.letra.toLowerCase() === "a" ? tNum : block.letra.toLowerCase()}
                 </span>
                 <div>
-                  <p class="text-xs font-bold text-slate-800">Manzana ${tNum}-${block.letra.toUpperCase()} <span class="text-[11px] font-mono font-normal text-slate-400">(${block.id})</span></p>
+                  <p class="text-xs font-bold text-slate-800">Manzana ${tNum}-${block.letra.toLowerCase() === "a" ? tNum : block.letra.toLowerCase()} <span class="text-[11px] font-mono font-normal text-slate-400">(${block.id})</span></p>
                   <p class="text-[11px] text-slate-500">${checked ? "Completada" : "Pendiente"}</p>
                 </div>
               </button>
