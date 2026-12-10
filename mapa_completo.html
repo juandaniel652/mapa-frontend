@@ -95,6 +95,24 @@
   user-select: none;
 }
 
+
+.calle-label {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 5.5px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  fill: #475569;
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+  user-select: none;
+  /* Halo blanco suave por si en algún punto roza un borde */
+  paint-order: stroke;
+  stroke: #ffffff;
+  stroke-width: 1.8px;
+  stroke-linejoin: round;
+}
+
 /* Planta de agua (Agua - celeste suave) */
 .referencia-hito.ref-agua {
   fill: #e0f2fe;
@@ -316,9 +334,31 @@
           class="w-full h-full max-w-none max-h-none"
           xmlns="http://www.w3.org/2000/svg"
         >
+  
           <g id="pan-zoom-layer">
             <!-- Capa base de polígonos (60 territorios intactos) -->
             <g id="territorios-layer">
+              <!-- Calles   1- 20 Horizontales -->
+                <g id="nombres-calles-horizontales">
+                <text x="976" y="958.5" class="calle-label">PUNTA ALTA</text>
+                <text x="976" y="897.5" class="calle-label">ARZULEA</text>
+                <text x="976" y="842.5" class="calle-label">GUERNICA</text>
+                <text x="976" y="789.5" class="calle-label">BIDAZOA</text>
+                <text x="976" y="730.5" class="calle-label">OYARZUN</text>
+                <text x="976" y="676" class="calle-label">ONDARRIBIA</text>
+                <text x="976" y="608" class="calle-label">EIBAR</text>
+                <text x="976" y="547.5" class="calle-label">BAYONA</text>
+                <text x="976" y="491.5" class="calle-label">ZUBEROA</text>
+                <text x="976" y="440.5" class="calle-label">ZUMAYA</text>
+                <text x="976" y="391" class="calle-label">ZULOAGA</text>
+                <text x="976" y="335" class="calle-label">RAMAYO</text>
+                <text x="976" y="280" class="calle-label">LOYOLA</text>
+                <text x="976" y="227" class="calle-label">AGUIRRE</text>
+                <text x="976" y="172.5" class="calle-label">ELCANO</text>
+                <text x="976" y="112.5" class="calle-label">TARTAGAL</text>
+                <text x="1156" y="290.5" class="calle-label">ITATI</text>
+                <text x="1156" y="258.5" class="calle-label">GRIGUERA</text>
+              </g>
               <g id="territorio-1" class="territorio">
                 <polygon
                   id="t1-a"
