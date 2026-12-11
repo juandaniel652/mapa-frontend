@@ -113,6 +113,12 @@
   stroke-linejoin: round;
 }
 
+.calle-vertical {
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: rotate(-270deg);
+}
+
 /* Planta de agua (Agua - celeste suave) */
 .referencia-hito.ref-agua {
   fill: #e0f2fe;
@@ -338,7 +344,7 @@
           <g id="pan-zoom-layer">
             <!-- Capa base de polígonos (60 territorios intactos) -->
             <g id="territorios-layer">
-              <!-- Calles   1- 20 Horizontales -->
+              <!-- Calles   1- 27 Horizontales -->
                 <g id="nombres-calles-horizontales">
                 <text x="976" y="958.5" class="calle-label">PUNTA ALTA</text>
                 <text x="976" y="897.5" class="calle-label">ARZULEA</text>
@@ -359,6 +365,23 @@
                 <text x="1156" y="290.5" class="calle-label">ITATI</text>
                 <text x="1156" y="258.5" class="calle-label">GRIGUERA</text>
               </g>
+              <!-- Calles   1- 27 Verticales -->
+              <g id="nombres-calles-verticales">
+              <text x="1210.5" y="928" class="calle-label calle-vertical">LA FONTAINE</text>
+              <text x="1171" y="922" class="calle-label calle-vertical">VIRGILIO</text>
+              <text x="1132" y="926.5" class="calle-label calle-vertical">VOLTAIRE</text>
+              <text x="1092" y="608" class="calle-label calle-vertical">HOMERO</text>
+              <text x="1051.5" y="608" class="calle-label calle-vertical">EUSKADI</text>
+              <text x="1014" y="608" class="calle-label calle-vertical">ARANA GOIRI</text>
+              <text x="975.5" y="576" class="calle-label calle-vertical">BUSTOS</text>
+              <text x="940.5" y="608" class="calle-label calle-vertical">IPARRAGUIRRE</text>
+              <text x="902" y="608" class="calle-label calle-vertical">TERRADA</text>
+              <text x="848" y="608" class="calle-label calle-vertical">O'HIGGINS</text>
+              <text x="1225" y="205" class="calle-label calle-vertical">PJE. DOS ARROYOS</text>
+              <text x="1197.5" y="208" class="calle-label calle-vertical">LA FONTAINE</text>
+              <text x="1156.5" y="201.5" class="calle-label calle-vertical">VIRGILIO</text>
+              <text x="1123" y="202.5" class="calle-label calle-vertical">VOLTAIRE</text>
+            </g>
               <g id="territorio-1" class="territorio">
                 <polygon
                   id="t1-a"
