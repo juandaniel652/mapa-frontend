@@ -84,6 +84,12 @@
   stroke-width: 1.2px;
 }
 
+.ref-salud {
+  fill: #fee2e2;
+  stroke: #dc2626;
+  stroke-width: 1.2px;
+}
+
 .etiqueta-salud {
   font-family: system-ui, -apple-system, sans-serif;
   font-size: 5px;
@@ -93,6 +99,32 @@
   dominant-baseline: central;
   pointer-events: none;
   user-select: none;
+}
+
+
+
+.etiqueta-parque {
+  fill: #1a1a1a; /* Negro suave, más prolijo y moderno que el negro puro */
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-anchor: middle; /* Centra horizontalmente cada tspan respecto a x="1167" */
+  dominant-baseline: middle;
+  letter-spacing: 0.4px;
+  
+  /* Halo blanco sutil para que se lea nítido sin importar el color del parque */
+  paint-order: stroke fill;
+  stroke: rgba(255, 255, 255, 0.75);
+  stroke-width: 2.5px;
+  stroke-linejoin: round;
+  
+  pointer-events: none; /* Evita que el texto bloquee el clic sobre el polígono */
+  user-select: none;
+}
+.etiqueta-chica {
+  font-size: 8px;
+  stroke-width: 1.5px;
+  letter-spacing: 0.2px;
 }
 
 
@@ -256,6 +288,8 @@
       ::-webkit-scrollbar-thumb:hover {
         background: #94a3b8;
       }
+
+      
     </style>
   </head>
   <body
@@ -415,7 +449,7 @@
               <text x="279" y="504.5" class="calle-label">LOS PINOS</text>
               <text x="181" y="540" class="calle-label">CAMILO MANDELLI</text>
               <text x="84" y="495" class="calle-label">MILLÁN</text>
-              <text x="312.5" y="469.5" class="calle-label">P. SANTIAGO</text>
+              <text x="307" y="469.5" class="calle-label">P. SANTIAGO</text>
               <text x="379" y="426" class="calle-label">PASAJE 6</text>
               <text x="380.5" y="397.5" class="calle-label">S. BRITO</text>
               <text x="379.5" y="366.5" class="calle-label">RAMIRO CARRIL</text>
@@ -423,18 +457,18 @@
               <text x="385.5" y="307.5" class="calle-label">CALLE 9</text>
               <text x="303" y="443" class="calle-label">FORGIONE</text>
               <text x="294" y="386.5" class="calle-label">ROCA</text>
-              <text x="285.5" y="351.5" class="calle-label">STA. FE</text>
+              <text x="285.5" y="353.5" class="calle-label">STA. FE</text>
               <text x="278" y="322" class="calle-label">CHACO</text>
               <text x="279" y="286" class="calle-label">ROSAS</text>
 
               <!-- Verticales -->
               <text x="29.5" y="468.5" class="calle-label calle-vertical">MERCURI</text>
               <text x="24" y="122" class="calle-label calle-vertical">CAP. RUBEN MARTELL</text>
-              <text x="212.5" y="470.5" class="calle-label calle-vertical">SALTA</text>
+              <text x="212.5" y="459.5" class="calle-label calle-vertical">SALTA</text>
               <text x="230.5" y="424" class="calle-label calle-vertical">CORRIENTES</text>
-              <text x="345" y="291.5" class="calle-label calle-vertical">CALLE 6</text>
+              <text x="348" y="291.5" class="calle-label calle-vertical">CALLE 6</text>
               <text x="295" y="180" class="calle-label calle-vertical">ROSARIO</text>
-              <text x="337" y="466.5" class="calle-label calle-vertical">TOMAS EDISON</text>
+              <text x="340" y="467.5" class="calle-label calle-vertical">TOMAS EDISON</text>
               <text x="321" y="420.5" class="calle-label calle-vertical">ROSARIO</text>
               <text x="236.5" y="240" class="calle-label calle-vertical">MAGRASSI</text>
 
@@ -442,12 +476,12 @@
               <text x="125" y="433" class="calle-label" transform="rotate(14 125 433)">RIO NEGRO</text>
               <text x="111" y="396" class="calle-label" transform="rotate(14 111 396)">JUJUY</text>
               <text x="143" y="364" class="calle-label" transform="rotate(14 143 364)">FORMOSA</text>
-              <text x="180" y="344" class="calle-label" transform="rotate(16 180 344)">J. SILVA</text>
+              <text x="180" y="348" class="calle-label" transform="rotate(16 180 348)">J. SILVA</text>
 
               <!-- Tramos de Rosas / Chaco / Lujan / Sta. Fe en 54-56 -->
               <text x="228" y="307" class="calle-label" transform="rotate(-18 228 307)">ROSAS</text>
               <text x="198.5" y="329" class="calle-label" transform="rotate(-270 198.5 329)">ROSAS</text>
-              <text x="187.5" y="292.5" class="calle-label" transform="rotate(24 187.5 292.5)">CHACO</text>
+              <text x="187.5" y="296.5" class="calle-label" transform="rotate(24 187.5 296.5)">CHACO</text>
               <text x="271" y="218" class="calle-label" transform="rotate(14 271 218)">LUJAN</text>
               <text x="191" y="218.5" class="calle-label" transform="rotate(28 191 218.5)">LUJAN</text>
               <text x="139" y="292.5" class="calle-label" transform="rotate(24 139 292.5)">STA. FE</text>
@@ -455,9 +489,9 @@
 
               <!-- Diagonales norte y oeste (50, 51, 52, 53, 55, 56, 59, 60) -->
               <text x="106.5" y="182" class="calle-label" transform="rotate(-56 106.5 182)">SAN MANCO</text>
-              <text x="132" y="54" class="calle-label" transform="rotate(-46 132 54)">T. FUEGO</text>
-              <text x="181.5" y="147.5" class="calle-label" transform="rotate(-62 181.5 147.5)">CALLE 102</text>
-              <text x="199.5" y="161.5" class="calle-label" transform="rotate(-64 199.5 161.5)">PASAJE ARROYO</text>
+              <text x="127" y="54" class="calle-label" transform="rotate(-46 127 54)">T. FUEGO</text>
+              <text x="181.5" y="147.5" class="calle-label" transform="rotate(-52 181.5 147.5)">CALLE 102</text>
+              <text x="199.5" y="166.5" class="calle-label" transform="rotate(-64 199.5 166.5)">PASAJE ARROYO</text>
               <text x="237.5" y="189.5" class="calle-label" transform="rotate(-52 237.5 189.5)">MERCURI</text>
               <text x="111" y="353.5" class="calle-label" transform="rotate(-46 111 353.5)">MERCURI</text>
               <text x="198.5" y="379.5" class="calle-label" transform="rotate(-60 198.5 379.5)">MISIONES</text>
@@ -469,8 +503,8 @@
               <text x="256" y="120.5" class="calle-label" transform="rotate(20 256 120.5)">LA PAZ</text>
               <text x="245" y="146" class="calle-label" transform="rotate(18 245 146)">P. TRIUNFO</text>
               <text x="74" y="78" class="calle-label" transform="rotate(19 74 78)">MIATELO</text>
-              <text x="81" y="61.5" class="calle-label" transform="rotate(14 81 61.5)">PJE. ARGENTINO</text>
-              <text x="145" y="28.5" class="calle-label" transform="rotate(18 145 28.5)">CAP. YABÉN</text>
+              <text x="62" y="61.5" class="calle-label" transform="rotate(14 62 61.5)">PJE. ARGENTINO</text>
+              <text x="145" y="24.5" class="calle-label" transform="rotate(18 145 24.5)">CAP. YABÉN</text>
             </g>
 
               <g id="territorio-1" class="territorio">
@@ -548,12 +582,18 @@
                   class="manzana"
                   points="985,851 1017,851 1017,891 985,891 985,851"
                 />
+                
                 <polygon
                   id="t3-d"
                   data-territorio="3"
                   data-letra="d"
                   class="manzana"
                   points="941,850 978,850 978,891 941,891 941,850"
+                />
+                <polygon
+                  id="Referencia-t3-d"
+                  class="referencia-hito ref-salud"
+                  points="966,852 976,852 976,862 966,862"
                 />
               </g>
               <g id="territorio-4" class="territorio">
@@ -1241,7 +1281,7 @@
                   data-territorio="25"
                   data-letra="b"
                   class="manzana"
-                  points="1091,122 1119,122 1119,139 1103,139 1103,152 1118,152 1118,165 1091,165 1091,122"
+                  points="1091,122 1119,122 1119,138 1100,138 1100,155 1109,155 1109,149 1119,149 1119,165 1091,165"
                 />
                 <polygon
                   id="t25-c"
@@ -1553,6 +1593,11 @@
                   data-letra="c"
                   class="manzana"
                   points="670,398 695,398 695,441 670,441 670,398"
+                />
+                <polygon
+                  id="Salita Salud"
+                  class="referencia-hito ref-salud"
+                  points="683,429 693,429 693,439 683,439"
                 />
                 <polygon
                   id="t37-d"
@@ -2202,7 +2247,29 @@
   <text x="578.5" y="284" class="etiqueta-escuela">ET 9</text>
   <text x="115.5" y="111.5" class="etiqueta-escuela" transform="rotate(14 115.5 111.5)">ES 35</text>
   <text x="751.5" y="575" class="etiqueta-agua" transform="rotate(-90 751.5 575)">AGUA</text>
-  <text x="688.5" y="419" class="etiqueta-salud" transform="rotate(-90 688.5 419)">SALITA</text>
+  <text x="688" y="434" class="etiqueta-salud">S</text>
+  <text x="971" y="857" class="etiqueta-salud">S</text>
+  <text x="1167" y="722" class="etiqueta-parque">
+    <tspan x="1167" dy="0">Parque</tspan>
+    <tspan x="1167" dy="16">Villa Albertina</tspan>
+  </text>
+    <text x="1158" y="411" class="etiqueta-parque">
+    <tspan x="1158" dy="0">Camping</tspan>
+    <tspan x="1158" dy="16">y piletas</tspan>
+    <tspan x="1158" dy="16">Villa Albertina</tspan>
+  </text>
+    <text x="512" y="489" class="etiqueta-parque">
+    <tspan x="512" dy="0">Campo</tspan>
+    <tspan x="512" dy="16">monjas</tspan>
+  </text>
+    <text x="749.5" y="520.5" class="etiqueta-parque etiqueta-chica">
+    <tspan x="749.5" dy="0">Plaza</tspan>
+    <tspan x="749.5" dy="9">1</tspan>
+  </text>
+    <text x="749" y="414.5" class="etiqueta-parque etiqueta-chica">
+    <tspan x="749" dy="0">Plaza</tspan>
+    <tspan x="749" dy="9">2</tspan>
+  </text>
 </g>
 
             <!-- Capa de etiquetas calculadas por centroide -->
@@ -2483,13 +2550,13 @@
           17: "#66B2FF",
           18: "#7E3F98",
           19: "#E6A8C5",
-          20: "#BFC4C9",
-          21: "#66B2FF",
+          20: "#66B2FF",
+          21: "#5A5E63",
           22: "#E6A8C5",
           23: "#F3E7C3",
           24: "#1E62D0",
           25: "#18C928",
-          26: "#D92B2B",
+          26: "#F26522", 
           27: "#F7E831",
           28: "#4A6B82",
           29: "#BFC4C9",
@@ -2499,13 +2566,13 @@
           33: "#39B58E",
           34: "#E5B822",
           35: "#4A6B82",
-          36: "#39B58E",
-          37: "#7A1F2B",
-          38: "#F26522",
+          36: "#66B2FF",
+          37: "#6E3B1E",
+          38: "#D92B2B",
           39: "#39B58E",
           40: "#6E3B1E",
           41: "#F3E7C3",
-          42: "#7A1F2B",
+          42: "#D92B2B",
           43: "#BFC4C9",
           44: "#E6A8C5",
           45: "#F7E831",
@@ -2514,13 +2581,13 @@
           48: "#18C928",
           49: "#F7E831",
           50: "#F26522",
-          51: "#E5B822",
+          51: "#7E3F98",
           52: "#7A1F2B",
           53: "#66B2FF",
           54: "#D81B60",
           55: "#4A6B82",
           56: "#F3E7C3",
-          57: "#BFC4C9",
+          57: "#D92B2B",
           58: "#6E3B1E",
           59: "#18C928",
           60: "#18C928",
